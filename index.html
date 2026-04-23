@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="page">
+        <h1>Hi, I'm Amiru Sasmina</h1>
+        <p>I am a web developer passionate about creating clean and functional websites.</p>
+        <h3>My Skills</h3>
+        <ul>
+            <li>HTML5 & CSS3</li>
+            <li>JavaScript</li>
+            <li>Responsive Design</li>
+        </ul><br><br>
+        <h3>Other Points</h3>
+        <ul><li>Professional Trader in Crypto and Stock Market</li>
+        <li>Traveller</li>
+        </ul>
+    </section>
+
+    <section id="blog" class="page">
+        <h2>My Blog</h2>
+        <p>Check out my latest thoughts on technology and design:</p>
+        <a href="https://medium.com/p/707d34a0c126/edit" target="_blank" class="blog-link">Read my Medium Blog</a>
+    </section>
+
+    <section id="contact" class="page">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Name" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="text" id="subject" placeholder="Subject" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <div id="formFeedback" class="hidden">Thank you! Your message has been received.</div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
